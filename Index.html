@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fox Database 🦊</title>
+  <link rel="stylesheet" href="website.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🦊 Fox Database</h1>
+    <p class="subtitle">Search foxes in database or get a random one!</p>
+    
+    <form id="searchForm">
+      <input type="text" id="searchInput" placeholder="Search: Red Fox, Arctic, Desert...">
+      <button type="submit">
+        <i class="fa fa-search"></i> Search
+      </button>
+    </form>
+  </div>
+  
+  <div id="searchHistory"></div>
+  <div id="result"></div>
+  
+  <script src="index.js"></script>
+</body>
+</html>
